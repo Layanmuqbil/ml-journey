@@ -1,0 +1,11 @@
+# Week 1: House Price EDA
+This project is my Week 1 wrap-up for learning data analysis and machine learning in Python. I used the House Price Dataset on Kaggle (https://www.kaggle.com/datasets/juhibhojani/house-price) and practiced what I learned from Day 2 to Day 5 inside eda.ipynb.
+# What I Did
+* **Exploring the data: Checked the columns, data types, and summary stats using Pandas.
+* **Cleaning & fixing formats: Converted price strings (Lac, Cr) into numbers, pulled numeric values out of text columns like area and bathrooms, filled missing values (Unknown for text and median for numbers), and removed duplicates.
+* **Grouping & summaries: Compared property prices by furnishing status, transaction type, and top locations using groupby and pivot tables.
+* **Visualization: Created charts in Seaborn and Matplotlib to see price distribution, how area relates to price, and which locations have higher median prices.
+# Tools Used
+* Python, Pandas, NumPy
+* Matplotlib, Seaborn
+* VS Code & Jupyter Notebook
